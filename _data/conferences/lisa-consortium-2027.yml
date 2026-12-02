@@ -353,7 +353,7 @@ local_committee:
     image_alt:
   - name: Matteo Schulz
     initials: MS
-    image: /assets/img/JS.jpeg
+    image: /assets/img/MS.jpeg
     image_alt:
   - name: Juhoon Son
     initials: JS
