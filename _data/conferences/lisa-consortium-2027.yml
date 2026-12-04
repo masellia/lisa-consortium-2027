@@ -327,6 +327,10 @@ local_committee:
     initials: NG
     image: /assets/img/NG.jpeg
     image_alt:
+  - name: Manuel Mariano
+    initials: MM
+    image:
+    image_alt:
   - name: Andrea Maselli
     initials: AM
     image: /assets/img/AM.jpeg
@@ -496,6 +500,8 @@ participants:
     affiliation: GSSI
   - name: Nicole Grillo
     affiliation: GSSI
+  - name: Manuel Mariano
+    affiliation: GSSI and University of Aveiro
   - name: Andrea Maselli
     affiliation: GSSI
   - name: Akshita Mittal
