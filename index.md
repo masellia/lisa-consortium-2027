@@ -116,3 +116,19 @@ conference_page: home
     <p>Group photo coming soon.</p>
   </div>
 </section>
+
+{% if conference.sponsors %}
+<section class="conference-section conference-sponsors-section" aria-labelledby="sponsors-title">
+  <h2 id="sponsors-title">Sponsors</h2>
+  <ul class="conference-sponsor-list">
+    {% for sponsor in conference.sponsors %}
+      <li>
+        <a class="conference-sponsor" href="{{ sponsor.url }}" target="_blank" rel="noopener noreferrer" title="{{ sponsor.full_name }}">
+          <img src="{{ sponsor.logo | relative_url }}" alt="{{ sponsor.full_name }} ({{ sponsor.name }}) logo" loading="lazy">
+          <span>{{ sponsor.full_name }}</span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
