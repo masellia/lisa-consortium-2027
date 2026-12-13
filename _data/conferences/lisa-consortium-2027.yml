@@ -371,6 +371,19 @@ local_committee:
     image: /assets/img/JS.jpeg
     image_alt:
 
+# Organizing Committee members from partner (co-sponsoring) institutions.
+partner_committee:
+  - name: Alessandra De Rosa
+    initials: ADR
+    affiliation: INAF (Istituto Nazionale di Astrofisica)
+    image:
+    image_alt:
+  - name: Rosa Valiante
+    initials: RV
+    affiliation: INAF (Istituto Nazionale di Astrofisica)
+    image:
+    image_alt:
+
 # Public-safe skeleton only: session blocks and times. No talk titles, speakers
 # or abstracts (restricted to LISA members via Indico).
 timetable:

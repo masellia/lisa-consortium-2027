@@ -1211,12 +1211,43 @@ a.conference-poster-thumb-frame.has-image:focus-visible {
   font-size: 1.2rem;
 }
 
-.conference-profile-card h2 {
+.conference-profile-card h2,
+.conference-profile-card h3 {
   margin: 0.85rem 0 0;
   font-family: var(--conference-serif);
   font-size: 1.15rem;
   font-weight: 400;
   line-height: 1.25;
+}
+
+.conference-profile-affiliation {
+  margin: 0.3rem 0 0;
+  color: var(--conference-muted);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.conference-partner-section {
+  margin-top: clamp(3.5rem, 7vw, 5.5rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--conference-line);
+}
+
+.conference-partner-section > h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--conference-serif);
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.conference-partner-section > p {
+  max-width: 820px;
+  margin: 0 0 clamp(1.5rem, 3vw, 2.5rem);
+  color: var(--conference-ink);
+  font-size: 1rem;
+  line-height: 1.75;
 }
 
 .conference-prose {
