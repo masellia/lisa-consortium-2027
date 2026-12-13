@@ -1074,6 +1074,47 @@ a.conference-poster-thumb-frame.has-image:focus-visible {
   height: auto;
 }
 
+.conference-sponsors-section h2 {
+  font-size: 2.6rem;
+}
+
+.conference-sponsor-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.conference-sponsor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--conference-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.conference-sponsor img {
+  display: block;
+  width: auto;
+  height: 110px;
+  transition: opacity 0.2s ease;
+}
+
+.conference-sponsor:hover img,
+.conference-sponsor:focus-visible img {
+  opacity: 0.8;
+}
+
+.conference-sponsor:hover span,
+.conference-sponsor:focus-visible span {
+  color: var(--conference-accent);
+}
+
 .conference-page-body {
   width: min(1180px, calc(100% - 3rem));
   margin: 0 auto;
