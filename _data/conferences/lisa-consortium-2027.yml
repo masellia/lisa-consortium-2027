@@ -329,7 +329,7 @@ local_committee:
     image_alt:
   - name: Manuel Mariano
     initials: MM
-    image:
+    image: /assets/img/MM.jpeg
     image_alt:
   - name: Andrea Maselli
     initials: AM
