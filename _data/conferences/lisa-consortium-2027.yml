@@ -311,6 +311,13 @@ about:
   - The 2027 meeting of the <a class="conference-address" href="https://www.lisamission.org/" target="_blank" rel="noopener">LISA Consortium</a> will take place at the Gran Sasso Science Institute in L'Aquila from 5 to 8 July 2027.
   - The meeting features a programme dedicated to discussing the gravitational wave science of the LISA Consortium, and allows members of the Working Groups to interact and share their research results.
 
+# Sponsoring institutions shown at the bottom of the home page.
+sponsors:
+  - name: INFN
+    full_name: Istituto Nazionale di Fisica Nucleare
+    logo: /assets/img/sponsors/infn.svg
+    url: https://home.infn.it/
+
 working_group_chairs:
   - To be announced
 
@@ -362,6 +369,19 @@ local_committee:
   - name: Juhoon Son
     initials: JS
     image: /assets/img/JS.jpeg
+    image_alt:
+
+# Organizing Committee members from partner (co-sponsoring) institutions.
+partner_committee:
+  - name: Alessandra De Rosa
+    initials: ADR
+    affiliation: INAF (Istituto Nazionale di Astrofisica)
+    image:
+    image_alt:
+  - name: Rosa Valiante
+    initials: RV
+    affiliation: INAF (Istituto Nazionale di Astrofisica)
+    image:
     image_alt:
 
 # Public-safe skeleton only: session blocks and times. No talk titles, speakers

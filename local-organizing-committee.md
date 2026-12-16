@@ -31,4 +31,26 @@ conference_section: information
       </article>
     {% endfor %}
   </div>
+
+  {% if conference.partner_committee %}
+  <section class="conference-partner-section" aria-labelledby="partner-committee-heading">
+    <h2 id="partner-committee-heading">Organizing Committee members from partner institutions</h2>
+    <p>The meeting is co-sponsored by the following institutions, represented on the organizing committee by:</p>
+    <div class="conference-profile-grid">
+      {% for member in conference.partner_committee %}
+        <article class="conference-profile-card">
+          {% if member.image %}
+            <img src="{{ member.image | relative_url }}" alt="{{ member.image_alt | default: member.name | escape }}" loading="lazy">
+          {% else %}
+            <div class="conference-profile-placeholder" role="img" aria-label="Portrait of {{ member.name }} coming soon">
+              <span>{{ member.initials }}</span>
+            </div>
+          {% endif %}
+          <h3>{{ member.name }}</h3>
+          {% if member.affiliation %}<p class="conference-profile-affiliation">{{ member.affiliation }}</p>{% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
 </div>
